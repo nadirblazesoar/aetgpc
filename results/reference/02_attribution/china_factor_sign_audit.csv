@@ -1,0 +1,4 @@
+measure,observed,reference_sign,sign_matches
+mean_VMG,0.004197978605432334,positive,True
+mean_PMO,0.009480120964044322,positive,True
+corr_MKT_SMB,0.18621815544932785,negative,False

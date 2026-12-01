@@ -1,0 +1,47 @@
+\par\smallskip\noindent\textit{Panel A. Broad eligible universe (ADV \(\geq\) CNY 8.33m)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrrrrr@{}}
+\toprule
+Model & Rank IC & HAC t & Top-30\% spread & Net CAGR (\%) & Vol. (\%) & Excess SR & Max DD (\%) & Turnover (\%) \\
+\midrule
+Baseline RF & 0.117 & 10.97 & 1.13 & 23.75 & 25.67 & 0.862 & \(-\)47.08 & 731.32 \\
+Baseline Screened RF & 0.113 & 10.80 & 1.11 & 22.88 & 25.63 & 0.846 & \(-\)47.25 & 776.45 \\
+Expanded RF & 0.119 & 11.33 & 1.17 & 24.35 & 25.85 & 0.879 & \(-\)46.94 & 724.64 \\
+Expanded Screened RF & 0.117 & 11.22 & 1.19 & 24.57 & 25.59 & 0.892 & \(-\)48.10 & 760.82 \\
+\addlinespace
+Expanded Ridge (CV) & 0.106 & 9.81 & 0.88 & 18.09 & 25.02 & 0.704 & \(-\)46.25 & 784.47 \\
+Expanded Ridge (fixed) & 0.109 & 9.64 & 1.04 & 21.27 & 25.72 & 0.795 & \(-\)47.22 & 777.36 \\
+Expanded XGB & 0.109 & 12.26 & 1.16 & 21.34 & 26.33 & 0.772 & \(-\)46.08 & 860.96 \\
+Expanded RF regressor & 0.121 & 11.43 & 1.20 & 25.32 & 26.77 & 0.882 & \(-\)47.84 & 742.98 \\
+\addlinespace
+Style-matched control & \textit{N/A} & \textit{N/A} & \textit{N/A} & 16.36 & 25.40 & 0.642 & \(-\)49.33 & 972.56 \\
+CSI All Share & \textit{N/A} & \textit{N/A} & \textit{N/A} & 4.92 & 22.35 & 0.217 & \(-\)57.85 & \textit{N/A} \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\par\smallskip\noindent\textit{Panel B. Liquid Half (top 50\% of eligible names by formation ADV)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrrrrr@{}}
+\toprule
+Model & Rank IC & HAC t & Top-30\% spread & Net CAGR (\%) & Vol. (\%) & Excess SR & Max DD (\%) & Turnover (\%) \\
+\midrule
+Baseline RF & 0.110 & 11.15 & 0.99 & 10.76 & 24.80 & 0.426 & \(-\)49.24 & 727.75 \\
+Baseline Screened RF & 0.108 & 11.15 & 0.95 & 10.32 & 24.91 & 0.412 & \(-\)51.19 & 764.27 \\
+Expanded RF & 0.113 & 11.14 & 1.00 & 10.69 & 24.78 & 0.429 & \(-\)50.07 & 727.54 \\
+Expanded Screened RF & 0.112 & 11.42 & 1.06 & 12.50 & 25.07 & 0.485 & \(-\)49.66 & 753.76 \\
+\addlinespace
+Expanded Ridge (CV) & 0.095 & 9.46 & 0.66 & 5.46 & 25.09 & 0.243 & \(-\)60.71 & 798.58 \\
+Expanded Ridge (fixed) & 0.096 & 9.51 & 0.79 & 6.91 & 25.77 & 0.293 & \(-\)57.24 & 826.68 \\
+Expanded XGB & 0.104 & 11.83 & 1.15 & 11.98 & 25.69 & 0.471 & \(-\)49.56 & 849.26 \\
+Expanded RF regressor & 0.116 & 11.97 & 1.07 & 12.03 & 25.45 & 0.473 & \(-\)49.50 & 757.03 \\
+\addlinespace
+Style-matched control & \textit{N/A} & \textit{N/A} & \textit{N/A} & 3.85 & 24.74 & 0.186 & \(-\)63.35 & 934.05 \\
+CSI All Share & \textit{N/A} & \textit{N/A} & \textit{N/A} & 4.92 & 22.35 & 0.217 & \(-\)57.85 & \textit{N/A} \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\par\smallskip{\footnotesize Top-30\% spread is the equal-weight monthly return difference (pp) between the highest-scoring 30\% of names and the remaining 70\%. Funded portfolios run from 1 March 2012 through 17 September 2026 (3,537 sessions) under Option A (continuous refit, 3 bp commission, 10 bp slippage, and dated 10/5 bp sell stamp duty). Excess SR uses daily returns over ChinaAMC 003003 MMF marks.}

@@ -1,0 +1,52 @@
+\par\smallskip\noindent\textit{Panel A. Benchmark PSR and zero-null Deflated Sharpe Ratio (DSR)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.4pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xlrrrrrrr@{}}
+\toprule
+\multicolumn{3}{c}{} & \multicolumn{3}{c}{Benchmark PSR} & \multicolumn{3}{c}{Zero-null DSR} \\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Portfolio & Sample & SR & vs. CSI & vs. V5 & vs. Fixed & PSR \(>\) 0 & Null DSR & Eff. trials \\
+\midrule
+Core min. variance, 18\% cap & Full (2013--2026) & 0.990 & 0.996 & 0.643 & 0.588 & 1.000 & 1.000 & 1.051 \\
+Timed equal-weight, 18\% cap & Full (2013--2026) & 0.989 & 0.996 & 0.642 & 0.587 & 1.000 & 1.000 & 1.051 \\
+\addlinespace
+Core min. variance, 18\% cap & Holdout (2020--2026) & 0.562 & 0.810 & 0.400 & 0.336 & 0.918 & 0.916 & 1.019 \\
+Timed equal-weight, 18\% cap & Holdout (2020--2026) & 0.556 & 0.805 & 0.394 & 0.331 & 0.916 & 0.913 & 1.019 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel B. White's Reality Check (RC) and Hansen's Superior Predictive Ability (SPA)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xlrrrrrr@{}}
+\toprule
+\multicolumn{2}{c}{} & \multicolumn{2}{c}{Full: Mean ret.} & \multicolumn{2}{c}{Full: Sharpe} & \multicolumn{2}{c}{Holdout: Sharpe} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Benchmark & Candidate family & RC p & SPA p & RC p & SPA p & RC p & SPA p \\
+\midrule
+CSI All Share & Canonical (22) & \(<.001\) & \(<.001\) & \(<.001\) & \(<.001\) & 0.094 & 0.086 \\
+Passive global 80/20 & Canonical (22) & \(<.001\) & \(<.001\) & \(<.001\) & \(<.001\) & 0.147 & 0.141 \\
+A-share sleeve (V5) & Canonical (22) & 0.987 & 1.000 & 0.308 & 0.002 & 0.394 & 0.007 \\
+Fixed satellites (80/20) & Canonical (22) & 0.127 & 0.069 & 0.495 & 0.321 & 0.884 & 0.823 \\
+\addlinespace
+CSI All Share & Overlay grid (192) & 0.003 & 0.003 & \(<.001\) & \(<.001\) & 0.113 & 0.110 \\
+Passive global 80/20 & Overlay grid (192) & \(<.001\) & 0.001 & \(<.001\) & \(<.001\) & 0.173 & 0.168 \\
+A-share sleeve (V5) & Overlay grid (192) & 0.977 & 1.000 & 0.178 & 0.231 & 0.582 & 0.582 \\
+Fixed satellites (80/20) & Overlay grid (192) & 0.915 & 1.000 & 0.304 & 0.372 & 0.753 & 1.000 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel C. Out-of-sample rank persistence and Combinatorially Symmetric Cross-Validation (CSCV)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xll@{}}
+\toprule
+Overfitting diagnostic (192-configuration overlay grid) & Estimate & Inference / detail \\
+\midrule
+192-grid dev. (2013--2019) vs. holdout (2020--2026) Sharpe rank correlation & \(\rho = 0.065\) & \(p = 0.372\) \\
+CSCV probability of backtest overfitting (16 blocks, 205 sessions/block) & PBO = 40.86\% & 12,870 balanced splits; mean OOS pct. 59.8\% \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\par\smallskip{\footnotesize In Panel A, \(N_{\text{eff}}\) is the eigenvalue participation ratio across the 192-configuration overlay grid; because every grid portfolio shares the dominant V5 A-share sleeve, \(N_{\text{eff}} \approx 1.05\) and zero-null DSR applies minimal deflation, making Panel B (RC/SPA against V5 and Fixed satellites) and Panel C (CSCV PBO) the binding data-mining tests.}

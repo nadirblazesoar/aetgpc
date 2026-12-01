@@ -1,0 +1,54 @@
+\par\smallskip\noindent\textit{Panel A. Cross-sectional Rank IC under filing-lag and vendor-flag stress tests}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.8pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xlrrrr@{}}
+\toprule
+Stock model & Accounting vintage rule & Form. & Rank IC & \(\Delta\) vs. base 40 & \(\Delta\) vs. as used \\
+\midrule
+Expanded RF & As-used vendor filings & 175 & 0.1195 & +0.0021 & 0.0000 \\
+Expanded RF & Statutory filing-lag gate & 175 & 0.1172 & \(-\)0.0003 & \(-\)0.0023 \\
+Expanded RF & 1-month announcement delay & 175 & 0.1180 & +0.0005 & \(-\)0.0016 \\
+Expanded RF & 3-month announcement delay & 175 & 0.1171 & \(-\)0.0004 & \(-\)0.0024 \\
+Expanded RF & Unrevised vendor rows (flag = 0) & 175 & 0.1182 & +0.0008 & \(-\)0.0013 \\
+Expanded RF & Baseline 40 factors (no additions) & 175 & 0.1175 & 0.0000 & \(-\)0.0021 \\
+\addlinespace
+Expanded Ridge (CV) & As-used vendor filings & 175 & 0.1066 & +0.0039 & 0.0000 \\
+Expanded Ridge (CV) & Statutory filing-lag gate & 175 & 0.1039 & +0.0012 & \(-\)0.0026 \\
+Expanded Ridge (CV) & 1-month announcement delay & 175 & 0.1034 & +0.0007 & \(-\)0.0032 \\
+Expanded Ridge (CV) & 3-month announcement delay & 175 & 0.1030 & +0.0003 & \(-\)0.0036 \\
+Expanded Ridge (CV) & Unrevised vendor rows (flag = 0) & 175 & 0.1046 & +0.0019 & \(-\)0.0020 \\
+Expanded Ridge (CV) & Baseline 40 factors (no additions) & 175 & 0.1027 & 0.0000 & \(-\)0.0039 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel B. Archived Tushare consolidated-statement overwrite inventory (study period)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.8pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Statement table & Study rows & Flag = 0 & Flag = 1 (revised) & Revised share (\%) & Repeated vintages \\
+\midrule
+Income statement & 274,281 & 119,139 & 155,142 & 56.56 & 0 \\
+Balance sheet & 267,716 & 125,809 & 141,907 & 53.01 & 0 \\
+Cash-flow statement & 272,854 & 110,518 & 162,336 & 59.50 & 0 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel C. Manual original-release audit across eight exchange filing episodes (27 fields)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.8pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Company \& fiscal period & Fields & Matched 1st rel. & Retained 1st rel. & Corrected (gated) & 1st value delayed \\
+\midrule
+Guozhong FY2022 & 3 & 0 & 3 & 0 & 0 \\
+Guozhong FY2023 & 5 & 0 & 0 & 3 & 2 \\
+Kangmei FY2017 & 4 & 0 & 4 & 0 & 0 \\
+Maoming 2024Q3 & 2 & 0 & 0 & 1 & 1 \\
+Maoming 2025Q1 & 3 & 1 & 0 & 1 & 1 \\
+Maoming FY2024 & 3 & 1 & 0 & 1 & 1 \\
+Moutai FY2023 & 6 & 6 & 0 & 0 & 0 \\
+Shanghai Broadband FY2023 & 1 & 0 & 0 & 1 & 0 \\
+\bottomrule
+\end{tabularx}
+\endgroup

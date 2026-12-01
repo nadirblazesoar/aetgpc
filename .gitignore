@@ -1,0 +1,31 @@
+# Local environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Locally reproduced outputs and staging state (published results live under results/)
+.local-workspace.json
+outputs/
+inputs/
+
+# Private raw market data and archived upstream caches (staged locally via scripts/stage_workspace.py)
+CITIC_L1_Price/
+stk_factor_pro/
+industry_constituent_weights/
+20100101constituents.xlsx
+stock_st/
+income/
+balancesheet/
+cashflow/
+index_daily/
+上市股票<=20260913.xlsx
+退市股票>=20100101.xlsx
+feature_construction_output/
+feature_construction_54_cache/
+feature_construction_54_data_cache/
+RF_RF_v5_cache/
+change-in-point_RF-RF_v1_output/
+change-in-point_RF-RF_v1_cache/

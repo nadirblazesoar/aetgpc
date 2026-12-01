@@ -1,0 +1,5 @@
+arm,rule,measure,increases_weakly,value_at_10000000,value_at_100000000,value_at_500000000
+EXPANDED_RF_RF,fixed,total_unfilled_orders,False,147459.0,45409.0,45665.0
+EXPANDED_RF_RF,nav_scaled,median_selected_adv_cny,True,134944930.25,365372301.25,712910667.0
+EXPANDED_RF2,fixed,total_unfilled_orders,False,140000.0,44386.0,43881.0
+EXPANDED_RF2,nav_scaled,median_selected_adv_cny,True,133192630.75,350919294.0,702630965.75

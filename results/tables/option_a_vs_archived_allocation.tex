@@ -1,0 +1,32 @@
+\begingroup\scriptsize\setlength{\tabcolsep}{2.2pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{CAGR (\%)} & \multicolumn{2}{c}{Zero-rate SR} & \multicolumn{2}{c}{Max DD (\%)} &  \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Portfolio & Arch. & Opt. A & Arch. & Opt. A & Arch. & Opt. A & Max replay err. \\
+\midrule
+80\% A-shares / 20\% MMF & 17.34 & 20.85 & 0.895 & 1.021 & \(-\)40.75 & \(-\)40.39 & 8.3e-17 \\
+Fixed satellites (80/20) & 18.98 & 21.89 & 0.959 & 1.057 & \(-\)40.66 & \(-\)40.42 & 1.5e-15 \\
+Shared-budget MMF match & 18.86 & 21.81 & 0.954 & 1.055 & \(-\)40.66 & \(-\)40.42 & 2.2e-16 \\
+Fixed-slot MMF match & 18.68 & 21.82 & 0.948 & 1.056 & \(-\)40.71 & \(-\)40.42 & 1.1e-16 \\
+Equal-weight trend & 19.36 & 22.32 & 0.973 & 1.073 & \(-\)40.59 & \(-\)40.34 & 1.1e-16 \\
+Inverse-volatility trend & 18.96 & 21.92 & 0.960 & 1.060 & \(-\)40.49 & \(-\)40.25 & 1.1e-16 \\
+Fixed-slot trend & 18.91 & 22.05 & 0.957 & 1.064 & \(-\)40.65 & \(-\)40.36 & 1.1e-16 \\
+A-share sleeve (V5) & 21.22 & 24.87 & 0.890 & 0.990 & \(-\)48.36 & \(-\)48.10 & 6.9e-17 \\
+Timed MMF & 13.07 & 16.09 & 0.808 & 0.944 & \(-\)39.81 & \(-\)39.63 & 1.1e-16 \\
+Timed MMF match & 14.55 & 17.02 & 0.879 & 0.984 & \(-\)39.72 & \(-\)39.66 & 2.2e-16 \\
+Timed trend & 14.64 & 17.12 & 0.886 & 0.990 & \(-\)39.55 & \(-\)39.49 & 2.2e-16 \\
+Timed inverse vol., 18\% cap & 15.34 & 17.15 & 1.053 & 1.159 & \(-\)27.08 & \(-\)26.72 & 2.2e-16 \\
+Timed inverse vol., 20\% cap & 15.63 & 17.48 & 1.043 & 1.147 & \(-\)29.65 & \(-\)29.32 & 4.4e-16 \\
+Core min. variance, 18\% cap & 15.57 & 17.42 & 1.069 & 1.176 & \(-\)27.04 & \(-\)26.66 & 2.2e-16 \\
+Core min. variance, 20\% cap & 15.85 & 17.74 & 1.058 & 1.164 & \(-\)29.61 & \(-\)29.28 & 8.3e-17 \\
+HRP satellites, 18\% cap & 15.26 & 17.07 & 1.049 & 1.155 & \(-\)27.07 & \(-\)26.70 & 2.2e-16 \\
+HRP satellites, 20\% cap & 15.55 & 17.40 & 1.039 & 1.143 & \(-\)29.63 & \(-\)29.31 & 2.2e-16 \\
+Satellite min. var., 18\% cap & 15.29 & 17.10 & 1.051 & 1.157 & \(-\)27.09 & \(-\)26.73 & 2.2e-16 \\
+Satellite min. var., 20\% cap & 15.57 & 17.42 & 1.041 & 1.145 & \(-\)29.66 & \(-\)29.34 & 4.4e-16 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\par\smallskip{\footnotesize Max replay err.\ is the maximum absolute discrepancy across all six tracked metrics between the archived v5.3 summary and the exact unadjusted replay prior to switching to Option A (continuous refit, dated stamp duty, and ChinaAMC 003003 cash marks).}

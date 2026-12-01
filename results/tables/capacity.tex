@@ -1,0 +1,26 @@
+\begingroup\scriptsize\setlength{\tabcolsep}{2.2pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xlrrrrrrrr@{}}
+\toprule
+Model & ADV rule & AUM (m) & Med. ADV & CAGR (\%) & Excess SR & Cash (\%) & Names & Partial buys & Zero-fill buys \\
+\midrule
+Expanded Screened RF & Fixed & 10.0 & 46.5 & 24.57 & 0.892 & 0.7 & 131.8 & 110,476 & 122,709 \\
+Expanded Screened RF & Fixed & 100.0 & 46.5 & 22.75 & 0.877 & 7.3 & 162.4 & 234,637 & 16,725 \\
+Expanded Screened RF & Fixed & 500.0 & 46.5 & 19.02 & 0.835 & 24.3 & 196.9 & 300,883 & 6,554 \\
+\addlinespace
+Expanded Screened RF & NAV-scaled & 10.0 & 134.9 & 19.39 & 0.729 & 0.0 & 127.4 & 87,921 & 243,158 \\
+Expanded Screened RF & NAV-scaled & 100.0 & 365.4 & 9.35 & 0.390 & 0.0 & 126.7 & 90,741 & 219,925 \\
+Expanded Screened RF & NAV-scaled & 500.0 & 712.9 & 1.17 & 0.066 & 10.6 & 112.7 & 68,582 & 174,555 \\
+\addlinespace
+Expanded RF & Fixed & 10.0 & 44.2 & 24.35 & 0.879 & 0.7 & 131.3 & 109,009 & 116,696 \\
+Expanded RF & Fixed & 100.0 & 44.2 & 23.16 & 0.892 & 8.1 & 161.2 & 232,579 & 17,211 \\
+Expanded RF & Fixed & 500.0 & 44.2 & 19.43 & 0.850 & 24.9 & 194.5 & 297,105 & 6,416 \\
+\addlinespace
+Expanded RF & NAV-scaled & 10.0 & 133.2 & 19.45 & 0.730 & 0.0 & 127.1 & 85,887 & 234,784 \\
+Expanded RF & NAV-scaled & 100.0 & 350.9 & 8.89 & 0.375 & 0.0 & 126.6 & 87,135 & 214,932 \\
+Expanded RF & NAV-scaled & 500.0 & 702.6 & 1.17 & 0.067 & 10.6 & 112.3 & 66,544 & 176,302 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\par\smallskip{\footnotesize Med.\ ADV is the median 20-session ADV (CNY millions) of selected target names. Every daily order is capped at 1\% of trailing ADV. Under the Fixed rule, partial fills rise monotonically with AUM while zero-fill buys fall because small-AUM residual cash falls below a 100-share board lot more frequently.}

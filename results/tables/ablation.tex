@@ -1,0 +1,61 @@
+\par\smallskip\noindent\textit{Panel A. Progressive build-up ladder (passive market to full overlay)}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+Strategy or ablation step & CAGR (\%) & Vol. (\%) & Excess SR & Max DD (\%) \\
+\midrule
+Passive market & 5.20 & 22.49 & 0.218 & \(-\)57.85 \\
+Baseline single RF & 23.96 & 25.96 & 0.854 & \(-\)47.08 \\
+Add accounting factors & 24.70 & 26.17 & 0.872 & \(-\)46.94 \\
+Add RF1 screening & 24.87 & 25.86 & 0.885 & \(-\)48.10 \\
+\addlinespace
+Add MMF buffer & 20.85 & 20.67 & 0.889 & \(-\)40.39 \\
+Add fixed foreign basket & 21.89 & 20.79 & 0.927 & \(-\)40.42 \\
+Add foreign trend & 21.92 & 20.76 & 0.929 & \(-\)40.25 \\
+Add equity timing & 17.12 & 17.53 & 0.835 & \(-\)39.49 \\
+Add 18\% volatility cap & 17.15 & 14.59 & 0.973 & \(-\)26.72 \\
+Add core minimum variance & 17.42 & 14.56 & 0.990 & \(-\)26.66 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel B. Leave-one-component-out (LOCO) from Core min. variance, 18\% cap}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
+\toprule
+Strategy or ablation step & CAGR (\%) & Vol. (\%) & Excess SR & Max DD (\%) & \(\Delta\) SR & \(\Delta\) Max DD (pp) \\
+\midrule
+Full core minimum variance & 17.42 & 14.56 & 0.990 & \(-\)26.66 & 0.000 & 0.00 \\
+\addlinespace
+Equal satellite weights & 17.50 & 14.66 & 0.989 & \(-\)26.80 & \(-\)0.001 & \(-\)0.14 \\
+Remove trend filter & 16.39 & 14.55 & 0.930 & \(-\)27.14 & \(-\)0.060 & \(-\)0.47 \\
+Remove foreign assets & 16.20 & 14.50 & 0.922 & \(-\)26.77 & \(-\)0.068 & \(-\)0.11 \\
+Fix V5 target at 80\% & 19.62 & 16.80 & 0.990 & \(-\)33.88 & 0.000 & \(-\)7.21 \\
+Fix V5 target at timed mean & 17.38 & 14.54 & 0.989 & \(-\)29.07 & \(-\)0.001 & \(-\)2.41 \\
+Remove volatility cap & 17.39 & 17.46 & 0.851 & \(-\)39.25 & \(-\)0.139 & \(-\)12.59 \\
+Remove RF1 screening & 16.68 & 14.58 & 0.945 & \(-\)25.80 & \(-\)0.045 & +0.86 \\
+Remove expanded accounting factors & 15.28 & 14.58 & 0.863 & \(-\)26.50 & \(-\)0.127 & +0.17 \\
+Remove core--satellite covariance & 17.10 & 14.57 & 0.971 & \(-\)26.73 & \(-\)0.020 & \(-\)0.06 \\
+Replace minimum variance with HRP & 17.07 & 14.58 & 0.969 & \(-\)26.70 & \(-\)0.021 & \(-\)0.03 \\
+Replace minimum variance with inverse volatility & 17.15 & 14.59 & 0.973 & \(-\)26.72 & \(-\)0.017 & \(-\)0.05 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel C. Leave-one-foreign-asset-out (LOAO) from Core min. variance, 18\% cap}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.5pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+\toprule
+Foreign sleeve specification & CAGR (\%) & Excess SR & Max DD (\%) & \(\Delta\) CAGR (pp) & \(\Delta\) SR \\
+\midrule
+Full 5-asset foreign sleeve & 17.42 & 0.990 & \(-\)26.66 & 0.00 & 0.000 \\
+\addlinespace
+Omit IVV (U.S. large-cap equity) & 16.71 & 0.950 & \(-\)26.56 & \(-\)0.71 & \(-\)0.040 \\
+Omit BIL (U.S. 1--3m Treasury bills) & 17.39 & 0.987 & \(-\)26.66 & \(-\)0.03 & \(-\)0.003 \\
+Omit IEF (U.S. 7--10y Treasuries) & 17.27 & 0.979 & \(-\)26.91 & \(-\)0.14 & \(-\)0.011 \\
+Omit GLD (Gold bullion) & 17.37 & 0.988 & \(-\)26.66 & \(-\)0.04 & \(-\)0.002 \\
+Omit AQMIX (Managed futures) & 17.07 & 0.966 & \(-\)26.77 & \(-\)0.35 & \(-\)0.024 \\
+\bottomrule
+\end{tabularx}
+\endgroup

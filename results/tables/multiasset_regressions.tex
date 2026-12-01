@@ -1,0 +1,35 @@
+\begingroup\scriptsize\setlength{\tabcolsep}{2pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xlrrrrrrr@{}}
+\toprule
+Portfolio & Model & Ann. \(\alpha\) (\%) & HAC t & Adj. R\textsuperscript{2} & MKT \(\beta\) & IVV \(\beta\) & GLD \(\beta\) & HM \(\gamma\) (t) \\
+\midrule
+A-share sleeve (V5) & Domestic CAPM & 18.05\textsuperscript{***} & 3.78 & 0.638 & 0.98 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+A-share sleeve (V5) & 5-factor (CN + global) & 17.82\textsuperscript{***} & 3.46 & 0.630 & 0.97 & 0.02 & 0.02 & \textit{N/A} \\
+A-share sleeve (V5) & Henriksson--Merton & 16.87\textsuperscript{***} & 2.68 & 0.635 & 1.00 & \textit{N/A} & \textit{N/A} & 0.04 (0.19) \\
+\addlinespace
+Fixed satellites (80/20) & Domestic CAPM & 15.32\textsuperscript{***} & 4.01 & 0.637 & 0.79 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+Fixed satellites (80/20) & 5-factor (CN + global) & 14.25\textsuperscript{***} & 3.45 & 0.632 & 0.78 & 0.05 & 0.05 & \textit{N/A} \\
+Fixed satellites (80/20) & Henriksson--Merton & 14.70\textsuperscript{***} & 2.81 & 0.635 & 0.80 & \textit{N/A} & \textit{N/A} & 0.02 (0.13) \\
+\addlinespace
+Timed inverse vol., 18\% cap & Domestic CAPM & 11.58\textsuperscript{***} & 3.27 & 0.520 & 0.54 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+Timed inverse vol., 18\% cap & 5-factor (CN + global) & 11.18\textsuperscript{***} & 2.73 & 0.511 & 0.55 & 0.01 & 0.03 & \textit{N/A} \\
+Timed inverse vol., 18\% cap & Henriksson--Merton & 9.77\textsuperscript{**} & 2.02 & 0.518 & 0.58 & \textit{N/A} & \textit{N/A} & 0.07 (0.32) \\
+\addlinespace
+Timed equal-weight, 18\% cap & Domestic CAPM & 11.87\textsuperscript{***} & 3.37 & 0.525 & 0.55 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+Timed equal-weight, 18\% cap & 5-factor (CN + global) & 11.18\textsuperscript{***} & 2.71 & 0.517 & 0.55 & 0.02 & 0.05 & \textit{N/A} \\
+Timed equal-weight, 18\% cap & Henriksson--Merton & 10.10\textsuperscript{**} & 2.09 & 0.523 & 0.58 & \textit{N/A} & \textit{N/A} & 0.07 (0.31) \\
+\addlinespace
+HRP satellites, 18\% cap & Domestic CAPM & 11.51\textsuperscript{***} & 3.24 & 0.520 & 0.54 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+HRP satellites, 18\% cap & 5-factor (CN + global) & 11.19\textsuperscript{***} & 2.74 & 0.510 & 0.55 & 0.00 & 0.03 & \textit{N/A} \\
+HRP satellites, 18\% cap & Henriksson--Merton & 9.65\textsuperscript{**} & 2.00 & 0.518 & 0.58 & \textit{N/A} & \textit{N/A} & 0.07 (0.33) \\
+\addlinespace
+Core min. variance, 18\% cap & Domestic CAPM & 11.80\textsuperscript{***} & 3.33 & 0.518 & 0.54 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+Core min. variance, 18\% cap & 5-factor (CN + global) & 11.60\textsuperscript{***} & 2.85 & 0.509 & 0.55 & \(-\)0.01 & 0.03 & \textit{N/A} \\
+Core min. variance, 18\% cap & Henriksson--Merton & 9.92\textsuperscript{**} & 2.07 & 0.516 & 0.57 & \textit{N/A} & \textit{N/A} & 0.07 (0.33) \\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+\par\smallskip{\footnotesize Newey--West HAC $p$-values determine significance stars: $^*p<0.10$, $^{**}p<0.05$, $^{***}p<0.01$.}
+\par\smallskip{\footnotesize Domestic CAPM and Henriksson--Merton use 162 complete months (2013-03 to 2026-08); the 5-factor model uses 161 jointly complete foreign-asset months and also includes IEF and AQMIX (loadings statistically insignificant across all portfolios). HM \(\gamma\) is the downside-put timing slope with its Newey--West \(t\)-statistic in parentheses.}

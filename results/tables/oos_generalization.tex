@@ -1,0 +1,53 @@
+\par\smallskip\noindent\textit{Panel A. Development, holdout, and walk-forward portfolio performance (CAGR and Max DD in \%)}\par\nobreak\smallskip
+\begingroup\scriptsize\setlength{\tabcolsep}{2pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}Xrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Dev. (2013--2019)} & \multicolumn{3}{c}{Holdout (2020--2026)} & \multicolumn{3}{c}{Walk-forward (2017--2026)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Portfolio & SR & CAGR & DD & SR & CAGR & DD & SR & CAGR & DD \\
+\midrule
+CSI All Share & 0.227 & 6.44 & \(-\)57.85 & 0.208 & 3.95 & \(-\)39.33 & 0.084 & 1.93 & \(-\)39.33 \\
+CSI 300 & 0.237 & 6.70 & \(-\)46.70 & 0.074 & 1.32 & \(-\)45.60 & 0.140 & 3.13 & \(-\)45.60 \\
+Domestic 60/40 & 0.239 & 6.25 & \(-\)30.02 & 0.079 & 1.98 & \(-\)28.23 & 0.142 & 3.23 & \(-\)28.23 \\
+Passive global 80/20 & 0.247 & 6.82 & \(-\)47.18 & 0.297 & 5.38 & \(-\)29.13 & 0.158 & 3.52 & \(-\)29.13 \\
+Global equal-weight & 0.389 & 6.05 & \(-\)8.94 & 0.989 & 8.57 & \(-\)7.60 & 0.794 & 7.37 & \(-\)7.60 \\
+\addlinespace
+A-share sleeve (V5) & 1.077 & 34.28 & \(-\)48.10 & 0.664 & 15.93 & \(-\)43.88 & 0.467 & 10.52 & \(-\)43.88 \\
+80\% A-shares / 20\% MMF & 1.083 & 28.55 & \(-\)40.39 & 0.666 & 13.45 & \(-\)36.09 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+Fixed satellites (80/20) & 1.097 & 28.99 & \(-\)40.42 & 0.732 & 15.02 & \(-\)35.80 & 0.527 & 10.44 & \(-\)35.80 \\
+Exposure-matched fixed & 1.126 & 24.77 & \(-\)33.46 & 0.729 & 12.49 & \(-\)29.32 & 0.530 & 9.06 & \(-\)29.32 \\
+Matched fixed, 18\% cap & 1.233 & 22.26 & \(-\)26.69 & 0.718 & 12.03 & \(-\)29.32 & 0.518 & 8.75 & \(-\)29.32 \\
+\addlinespace
+Timed trend & 1.106 & 26.44 & \(-\)39.49 & 0.491 & 8.28 & \(-\)24.52 & 0.383 & 6.63 & \(-\)24.52 \\
+Timed inverse vol., 18\% cap & 1.412 & 26.07 & \(-\)26.72 & 0.526 & 8.68 & \(-\)23.57 & 0.409 & 6.90 & \(-\)23.57 \\
+Timed equal-weight, 18\% cap & 1.419 & 26.22 & \(-\)26.80 & 0.556 & 9.20 & \(-\)23.52 & 0.435 & 7.29 & \(-\)23.52 \\
+HRP satellites, 18\% cap & 1.412 & 26.07 & \(-\)26.70 & 0.517 & 8.53 & \(-\)23.57 & 0.400 & 6.77 & \(-\)23.57 \\
+Satellite min. var., 18\% cap & 1.415 & 26.13 & \(-\)26.73 & 0.517 & 8.52 & \(-\)23.55 & 0.403 & 6.80 & \(-\)23.55 \\
+Core min. variance, 18\% cap & 1.410 & 26.00 & \(-\)26.66 & 0.562 & 9.23 & \(-\)23.48 & 0.435 & 7.24 & \(-\)23.48 \\
+\addlinespace
+Dev.-selected grid (CFG 104) & 1.457 & 25.05 & \(-\)21.29 & 0.509 & 8.24 & \(-\)23.53 & \textit{N/A} & \textit{N/A} & \textit{N/A} \\
+Annual walk-forward & \textit{N/A} & \textit{N/A} & \textit{N/A} & \textit{N/A} & \textit{N/A} & \textit{N/A} & 0.447 & 7.43 & \(-\)23.53 \\
+\bottomrule
+\end{tabularx}
+\endgroup
+\par\smallskip\noindent\textit{Panel B. Annual expanding-window configuration selections}\par\nobreak\smallskip
+\begingroup\footnotesize\setlength{\tabcolsep}{2.8pt}
+\noindent
+\begin{tabularx}{\linewidth}{@{}lXlr@{}}
+\toprule
+Test year & Selected configuration (from 192-grid) & Data cutoff & IS Sharpe \\
+\midrule
+2017 & CFG\_152: Sat. min. var., 16\% cap, 30d EWMA, 6/12m eq., 12m for. & 2016-12-30 & 2.127 \\
+2018 & CFG\_153: Sat. min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2017-12-29 & 1.760 \\
+2019 & CFG\_157: Core min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2018-12-28 & 1.496 \\
+2020 & CFG\_104: Sat. min. var., 16\% cap, 30d EWMA, 3/12m eq., 12m for. & 2019-12-31 & 1.455 \\
+2021 & CFG\_104: Sat. min. var., 16\% cap, 30d EWMA, 3/12m eq., 12m for. & 2020-12-31 & 1.432 \\
+2022 & CFG\_157: Core min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2021-12-31 & 1.301 \\
+2023 & CFG\_157: Core min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2022-12-30 & 1.190 \\
+2024 & CFG\_153: Sat. min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2023-12-29 & 1.203 \\
+2025 & CFG\_157: Core min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2024-12-31 & 1.025 \\
+2026 & CFG\_157: Core min. var., 18\% cap, 30d EWMA, 6/12m eq., 12m for. & 2025-12-31 & 1.108 \\
+\bottomrule
+\end{tabularx}
+\endgroup

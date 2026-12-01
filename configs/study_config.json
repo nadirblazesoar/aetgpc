@@ -1,0 +1,29 @@
+{
+  "paths": {
+    "stock_run": "outputs/v5/run_20261115T185230Z_ef1b97",
+    "global_run": "outputs/v5_global_assets/run_20261122T092556734727Z",
+    "allocation_archive": "outputs/v5_3/run_20261122T164447298521Z",
+    "further_evaluation": "outputs/v5_further_evaluation",
+    "mmf_wealth": "outputs/v5_further_evaluation/allocation/chinaamc_003003_cash_wealth.csv",
+    "feature_run": "feature_construction_output/run_20261115T155655Z_f1da5d",
+    "cost_schedule": "configs/china_dated_costs.csv"
+  },
+  "options": {
+    "seed": 42,
+    "split_date": "2020-01-01",
+    "funded_end": "2026-09-17",
+    "allocation_start": "2013-03-01",
+    "mmf_hurdle_start": "2014-03-01",
+    "broad_adv_cny": 8333333.333333334,
+    "target_holdings": 120,
+    "industry_count_cap": 18,
+    "primary_stock_arm": "EXPANDED_RF_RF",
+    "primary_stock_universe": "BROAD",
+    "liquid_half_stock_arm": "EXPANDED_RF_RF",
+    "primary_allocation_arm": "M5_CORE_MIN_VAR_VOL18",
+    "primary_trend_signal": "positive",
+    "auc_policy": "archived_label_gate_and_funded_outcome_cutoff",
+    "pmo_signal": "F33_mean_turnover_21_proxy",
+    "brinson_benchmark": "cap_weighted_eligible_universe"
+  }
+}

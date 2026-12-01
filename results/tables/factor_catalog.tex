@@ -1,0 +1,64 @@
+\begingroup\scriptsize\setlength{\tabcolsep}{1.8pt}
+\begin{longtable}{@{}lp{.15\linewidth}p{.09\linewidth}p{.27\linewidth}rrrrrrr@{}}
+\toprule
+ID & Factor & Group & Formula & Cov. (\%) & Rank IC & ICIR & HAC t & BH q & RF1 (\%) & OOB drop \\
+\midrule\endfirsthead
+\toprule
+ID & Factor & Group & Formula & Cov. (\%) & Rank IC & ICIR & HAC t & BH q & RF1 (\%) & OOB drop \\
+\midrule\endhead
+\bottomrule\endfoot
+F01 & earnings yield & valuation & TTM(n\_income\_attr\_p) / MC & 98.9 & 0.028 & 0.66 & 3.01 & 0.006 & 90.3 & 0.0017 \\
+F02 & book to market & valuation & total\_hldr\_eqy\_exc\_min\_int(k) / MC & 99.9 & 0.047 & 0.91 & 4.12 & \(<.001\) & 89.7 & 0.0021 \\
+F03 & operating cashflow yield & valuation & TTM(n\_cashflow\_act) / MC & 99.5 & 0.026 & 0.74 & 3.32 & 0.002 & 80.6 & 0.0008 \\
+F04 & sales yield & valuation & TTM(revenue) / MC & 98.9 & 0.028 & 0.59 & 2.58 & 0.019 & 85.7 & 0.0011 \\
+F05 & roe ttm & quality & TTM(n\_income\_attr\_p) / AVG\_PARENT\_EQUITY & 98.5 & 0.001 & 0.04 & 0.13 & 0.896 & 72.6 & 0.0004 \\
+F06 & roa ttm & quality & TTM(n\_income) / AVG\_ASSETS & 98.9 & 0.005 & 0.13 & 0.49 & 0.664 & 81.7 & 0.0006 \\
+F07 & gross margin ttm & quality & (TTM(revenue) - TTM(oper\_cost)) / TTM(revenue) & 98.9 & 0.004 & 0.14 & 0.49 & 0.664 & 85.1 & 0.0007 \\
+F08 & net margin ttm & quality & TTM(n\_income) / TTM(revenue) & 98.9 & 0.005 & 0.17 & 0.64 & 0.579 & 82.9 & 0.0004 \\
+F09 & cash conversion ttm & quality & TTM(n\_cashflow\_act) / TTM(n\_income) & 82.5 & 0.014 & 0.70 & 2.94 & 0.007 & 76.6 & 0.0003 \\
+F10 & accruals to assets & quality & (TTM(n\_income) - TTM(n\_cashflow\_act)) / AVG\_ASSETS & 98.8 & \(-\)0.011 & \(-\)0.54 & \(-\)2.17 & 0.049 & 67.4 & 0.0002 \\
+F11 & liabilities to assets & financial structure & total\_liab(k) / total\_assets(k) & 99.9 & \(-\)0.009 & \(-\)0.24 & \(-\)1.00 & 0.396 & 73.1 & 0.0003 \\
+F12 & noncurrent liabilities to equity & financial structure & total\_ncl(k) / total\_hldr\_eqy\_exc\_min\_int(k) & 98.8 & \(-\)0.010 & \(-\)0.28 & \(-\)1.16 & 0.324 & 90.3 & 0.0016 \\
+F13 & fixed assets to assets & financial structure & fix\_assets(k) / total\_assets(k) & 99.9 & 0.010 & 0.38 & 1.26 & 0.298 & 77.7 & 0.0006 \\
+F14 & current ratio & liquidity & total\_cur\_assets(k) / total\_cur\_liab(k) & 99.9 & 0.009 & 0.24 & 0.96 & 0.406 & 80.0 & 0.0007 \\
+F15 & quick ratio & liquidity & (total\_cur\_assets(k) - inventories(k)) / total\_cur\_liab(k) & 99.1 & 0.008 & 0.21 & 0.87 & 0.432 & 82.3 & 0.0007 \\
+F16 & cash to assets & liquidity & money\_cap(k) / total\_assets(k) & 99.9 & 0.008 & 0.32 & 1.22 & 0.306 & 71.4 & 0.0003 \\
+F17 & sales growth yoy & growth & TTM(revenue,k) / TTM(revenue,k-4) - 1 & 98.6 & 0.008 & 0.29 & 1.01 & 0.393 & 82.3 & 0.0006 \\
+F18 & parent profit growth yoy & growth & (TTM(parent\_profit,k)-TTM(parent\_profit,k-4)) / abs(TTM(parent\_profit,k-4)) & 98.7 & 0.007 & 0.33 & 1.23 & 0.306 & 71.4 & 0.0002 \\
+F19 & operating cashflow growth yoy & growth & (TTM(OCF,k)-TTM(OCF,k-4)) / abs(TTM(OCF,k-4)) & 99.4 & 0.010 & 0.95 & 3.61 & 0.001 & 77.7 & 0.0002 \\
+F20 & roe change yoy & growth & ROE\_TTM(k) - ROE\_TTM(k-4) & 97.9 & 0.014 & 0.71 & 3.57 & 0.001 & 66.9 & 0.0001 \\
+F21 & asset growth yoy & growth & total\_assets(k) / total\_assets(k-4) - 1 & 99.9 & \(-\)0.003 & \(-\)0.11 & \(-\)0.42 & 0.705 & 78.3 & 0.0006 \\
+F22 & asset turnover ttm & efficiency & TTM(revenue) / AVG\_ASSETS & 98.9 & 0.004 & 0.22 & 0.90 & 0.427 & 75.4 & 0.0003 \\
+F23 & inventory turnover ttm & efficiency & TTM(oper\_cost) / AVG\_INVENTORY & 97.6 & \(-\)0.001 & \(-\)0.06 & \(-\)0.34 & 0.746 & 85.1 & 0.0006 \\
+F24 & log total market cap & size & log(MC) & 100.0 & \(-\)0.051 & \(-\)0.94 & \(-\)3.26 & 0.003 & 90.9 & 0.0028 \\
+F25 & log circulating market cap & size & log(CIRC\_MC) & 100.0 & \(-\)0.036 & \(-\)0.66 & \(-\)2.35 & 0.033 & 82.3 & 0.0016 \\
+F26 & momentum 21 & momentum & P(t)/P(t-21)-1; full calendar-aligned window & 99.9 & \(-\)0.063 & \(-\)1.39 & \(-\)5.95 & \(<.001\) & 93.1 & 0.0028 \\
+F27 & momentum 63 & momentum & P(t)/P(t-63)-1; full calendar-aligned window & 98.6 & \(-\)0.064 & \(-\)1.37 & \(-\)5.14 & \(<.001\) & 93.1 & 0.0016 \\
+F28 & momentum 126 & momentum & P(t)/P(t-126)-1; full calendar-aligned window & 95.5 & \(-\)0.043 & \(-\)0.94 & \(-\)3.48 & 0.001 & 92.6 & 0.0022 \\
+F29 & momentum 252 & momentum & P(t)/P(t-252)-1; full calendar-aligned window & 88.9 & \(-\)0.031 & \(-\)0.62 & \(-\)2.38 & 0.031 & 78.9 & 0.0017 \\
+F30 & volatility 21 & volatility & std(last 21 daily simple returns,ddof=1)*sqrt(252) & 99.9 & \(-\)0.078 & \(-\)1.46 & \(-\)7.72 & \(<.001\) & 68.6 & 0.0011 \\
+F31 & volatility 63 & volatility & std(last 63 daily simple returns,ddof=1)*sqrt(252) & 98.6 & \(-\)0.077 & \(-\)1.34 & \(-\)7.42 & \(<.001\) & 72.0 & 0.0010 \\
+F32 & volatility 126 & volatility & std(last 126 daily simple returns,ddof=1)*sqrt(252) & 95.5 & \(-\)0.069 & \(-\)1.17 & \(-\)6.11 & \(<.001\) & 81.1 & 0.0011 \\
+F33 & mean turnover 21 & turnover & mean(turnover\_rate over 21 exchange sessions)/100; no activity fill & 99.9 & \(-\)0.074 & \(-\)1.35 & \(-\)6.71 & \(<.001\) & 76.0 & 0.0020 \\
+F34 & mean turnover 63 & turnover & mean(turnover\_rate over 63 exchange sessions)/100; no activity fill & 94.8 & \(-\)0.062 & \(-\)1.09 & \(-\)5.31 & \(<.001\) & 74.9 & 0.0010 \\
+F35 & log traded value 21 & trading liquidity & log(mean(amount over 21 sessions)*1000) & 99.9 & \(-\)0.100 & \(-\)2.29 & \(-\)8.92 & \(<.001\) & 83.4 & 0.0036 \\
+F36 & ma distance 20 & technical & P(t)/SMA\_20(P)-1 & 100.0 & \(-\)0.055 & \(-\)1.29 & \(-\)5.49 & \(<.001\) & 92.0 & 0.0024 \\
+F37 & ma distance 60 & technical & P(t)/SMA\_60(P)-1 & 98.7 & \(-\)0.069 & \(-\)1.39 & \(-\)5.74 & \(<.001\) & 88.6 & 0.0019 \\
+F38 & rsi 14 & technical & Wilder RSI14/100; reset after unknown price gaps & 100.0 & \(-\)0.055 & \(-\)1.22 & \(-\)5.42 & \(<.001\) & 81.7 & 0.0013 \\
+F39 & normalized macd histogram & technical & 2*(EMA12-EMA26-EMA9(difference))/P; min 130 observed sessions in current known-price segment & 95.2 & \(-\)0.028 & \(-\)0.79 & \(-\)3.20 & 0.003 & 90.9 & 0.0015 \\
+F40 & drawdown 63 & technical & P(t)/max(P over 63 sessions)-1 & 98.6 & \(-\)0.019 & \(-\)0.41 & \(-\)1.61 & 0.161 & 89.1 & 0.0016 \\
+F42 & free cashflow yield ttm & valuation & [TTM(OCF,q)-TTM(CAPEX,q)]/MC\_t & 98.7 & 0.012 & 0.59 & 2.67 & 0.015 & 76.6 & 0.0003 \\
+F43 & free cashflow margin ttm & valuation & [TTM(OCF,q)-TTM(CAPEX,q)]/TTM(revenue,q) & 96.8 & 0.010 & 0.51 & 2.27 & 0.039 & 72.0 & 0.0001 \\
+F44 & sales growth accel q & growth & SalesYoY(q)-SalesYoY(q-1) & 93.4 & 0.018 & 1.42 & 5.93 & \(<.001\) & 78.9 & 0.0005 \\
+F45 & parent profit growth accel q & quality & ParentProfitYoY(q)-ParentProfitYoY(q-1); signed absolute-base growth & 93.5 & 0.020 & 1.45 & 5.57 & \(<.001\) & 78.9 & 0.0006 \\
+F46 & ocf growth accel q & quality & OCFYoY(q)-OCFYoY(q-1); signed absolute-base growth & 94.2 & 0.003 & 0.53 & 2.10 & 0.056 & 76.6 & 0.0003 \\
+F47 & roe change q & quality & ROE\_TTM(q)-ROE\_TTM(q-1) & 94.9 & 0.027 & 1.32 & 5.38 & \(<.001\) & 81.1 & 0.0010 \\
+F48 & gross margin change q & quality & GM\_TTM(q)-GM\_TTM(q-1) & 98.1 & 0.020 & 1.44 & 5.86 & \(<.001\) & 75.4 & 0.0006 \\
+F49 & roe stability 8q & quality & sample\_std(ROE\_TTM(q-j),j=0..7,ddof=1); 8/8 required & 84.0 & \(-\)0.027 & \(-\)1.34 & \(-\)6.02 & \(<.001\) & 81.1 & 0.0006 \\
+F50 & gross margin stability 8q & quality & sample\_std(GM\_TTM(q-j),j=0..7,ddof=1); 8/8 required & 89.5 & \(-\)0.015 & \(-\)0.97 & \(-\)4.10 & \(<.001\) & 80.6 & 0.0004 \\
+F51 & capex to assets & efficiency & TTM(CAPEX,q)/AVG\_ASSETS(q) & 95.9 & 0.005 & 0.23 & 0.92 & 0.423 & 78.9 & 0.0004 \\
+F52 & rd expense rate & efficiency & TTM(income.rd\_exp,q)/TTM(revenue,q); undisclosed R\&D is null & 61.1 & 0.020 & 0.35 & 1.16 & 0.324 & 38.3 & 0.0034 \\
+F53 & asset turnover change q & efficiency & TURN\_TTM(q)-TURN\_TTM(q-1) & 95.2 & 0.015 & 0.97 & 4.04 & \(<.001\) & 74.3 & 0.0002 \\
+F54 & investment efficiency gap & efficiency & SalesYoY(q)-AssetYoY(q) at a common fiscal anchor & 98.5 & 0.011 & 0.74 & 3.74 & \(<.001\) & 69.7 & 0.0002 \\
+\end{longtable}
+\endgroup
